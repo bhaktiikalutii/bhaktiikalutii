@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there, I'm Bhakti! 👋🌸
 
-<!--
-**bhaktiikalutii/bhaktiikalutii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science Engineering student from India who loves building software, solving problems, and constantly learning new technologies.
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Data Structures & Algorithms
+- Artificial Intelligence & Machine Learning
+- Full Stack Development
+
+## 🚀 Currently Working On
+
+- Building my developer portfolio
+- Growing my GitHub one project at a time
+- Personal development
+- AI Internship projects
+
+## 💖 Interests
+
+- 💻 Software Development
+- 🤖 Artificial Intelligence
+- 📚 Reading
+- ✍️ Writing Stories
+- 🌸 Learning something new every day
+
+## 📫 Connect with me
+
+Coming soon...
